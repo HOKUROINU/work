@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>웹툰</title>
+<style>
+  :root { --bg: #ffffff; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #121212; } }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { background: var(--bg); }
+  main {
+    width: 100%;
+    max-width: 720px;   /* PC에서 가운데 정렬되는 최대 폭 */
+    margin: 0 auto;
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  img {
+    display: block;     /* 컷 사이 틈 제거 */
+    width: 100%;
+    height: auto;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+</style>
+</head>
+<body>
+<main>
+  <img src="images/001.jpg" width="280" height="2576" alt="" decoding="async">
+  <img src="images/002.jpg" width="280" height="2576" alt="" loading="lazy" decoding="async">
+  <img src="images/003.jpg" width="280" height="2576" alt="" loading="lazy" decoding="async">
+  <img src="images/004.jpg" width="280" height="2576" alt="" loading="lazy" decoding="async">
+  <img src="images/005.jpg" width="280" height="2576" alt="" loading="lazy" decoding="async">
+  <img src="images/006.jpg" width="280" height="2576" alt="" loading="lazy" decoding="async">
+  <img src="images/007.jpg" width="280" height="2576" alt="" loading="lazy" decoding="async">
+  <img src="images/008.jpg" width="280" height="2576" alt="" loading="lazy" decoding="async">
+  <img src="images/009.jpg" width="478" height="2576" alt="" loading="lazy" decoding="async">
+</main>
+</body>
+</html>
